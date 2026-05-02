@@ -13,6 +13,6 @@
     "@middy/core": "^4.1.0",
     "@middy/http-json-body-parser": "^4.1.0",
     "aws-sdk": "^2.1297.0",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   }
 }
